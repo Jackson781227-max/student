@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+header{
+    background:#1e3a8a;
+    color:white;
+    padding:15px;
+}
+.container{
+    max-width:800px;
+    margin:20px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+input,select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #d0dcd3;
+    border-radius:5px;
+}
+button{
+    background:#8a1e29;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Course Registration</h2>
+</header>
+
+<div class="container">
+
+<form>
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Matric Number</label>
+<input type="text" placeholder="Enter matric number">
+
+<label>Select Course</label>
+<select>
+    <option>GST121 - Nigerian People and culture</option>
+    <option>MTH121 - General Mathematics</option>
+    <option>PHY121 - General Physic</option>
+    <option>PHY128 - General Practical Physic</option>
+    <option>COS121 - Promblem Solving</option>
+    <option>UYY-DTS121 -Foundation of web technologies for data Science </option>
+    <option>UUY-DTS122 -Introduction to Information and Communication Management </option>
+</select>
+
+<button type="submit">Register Course</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

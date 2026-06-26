@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#468a1e;
+    color:white;
+    padding:5px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:20px;
+}
+.container{
+    padding:20px;
+}
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Student Dashboard</h2>
+    <nav>
+        <a href="profile.html">Profile</a>
+        <a href="results.html">Results</a>
+        <a href="registration.html">Course Registration</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2 id="name">Welcome back, Jackson Etimbuk Ime</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Registered Courses</h3>
+            <p>8 Courses</p>
+        </div>
+
+        <div class="card">
+            <h3>Current GPA</h3>
+            <p>4.25</p>
+        </div>
+
+        <div class="card">
+            <h3>Semester</h3>
+            <p>Second Semester</p>
+        </div>
+
+    
+    </div>
+</div>
+
+</body>
+</html>
